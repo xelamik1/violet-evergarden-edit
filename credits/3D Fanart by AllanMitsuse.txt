@@ -1,0 +1,21 @@
+Title: 3D Fanart
+URL: http://sketchfab.com/3d-models/3d-fanart-violet-evergarden-0ad8c5f5c630412eb4d240d5d46a1295
+Author: https://sketchfab.com/allanmit
+
+Vertices: 260403
+Polygons: 511517
+Animations: 0
+
+Download Date: 18/12/2026
+Download Format: GLTF
+Download File: 0ad8c5f5c630412eb4d240d5d46a1295.gltf
+
+Textures: 8
+#1: 3e7015c652724bde8c294e1919f1989b_RGB_UV10.png
+#2: 4a58ce8e3e8d456694d5b81ca41d80f4_RGB_UV03.png
+#3: 54a5f11391294de5b3c6bf73b9386bdd_RGB_bordas.png
+#4: 5c24be75af564881876a92c1c5e0459f_RGB_UV02.png
+#5: 74700e08d4ac4fcf9ebce3ba5a17e876_RGB_UV01.jpeg
+#6: 7b5bb8e418394fef9261f44472b81ad9_RGB_UV04.png
+#7: c2d4ef40d9b74a65a3723c03cdbe170f_RGB_UV06.png
+#8: c71928747d8042198238eec606ae7aa0_RGB_UV05.png

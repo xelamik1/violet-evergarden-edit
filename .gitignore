@@ -1,0 +1,7 @@
+__pycache__/
+*.blend1
+*.log
+log_*.txt
+aura_shot/passes_cam/
+aura_shot/frames_cam*/
+violet_turn_render.mp4
